@@ -38,7 +38,7 @@ I care about clean interfaces, systems that stay out of the way, and code that a
 
 ## Featured projects
 
-Six builds from my portfolio — each one shipped, linked and open to explore.
+Three builds from my portfolio — each one shipped, linked and open to explore.
 
 <table>
 <tr>
@@ -62,26 +62,7 @@ Six builds from my portfolio — each one shipped, linked and open to explore.
 <sub>Food ordering · Flutter · Firebase</sub><br>
 <a href="https://johnfoodland.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=vercel&logoColor=17325C" alt="Live demo" height="28"/></a> <a href="https://github.com/MerjohnPagente/JohnFood"><img src="https://img.shields.io/badge/Source-17325C?style=for-the-badge&logo=github&logoColor=FFB02E" alt="Source" height="28"/></a>
 </td>
-<td width="50%" valign="top">
-<a href="https://merjohnpagente.github.io/-regex-challenge-game/"><img src="./assets/projects/regex.jpg" alt="Regex Challenge Game" width="100%"></a><br><br>
-<strong>Regex Challenge Game</strong><br>
-<sub>Learning game · HTML · CSS · JavaScript</sub><br>
-<a href="https://merjohnpagente.github.io/-regex-challenge-game/"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=githubpages&logoColor=17325C" alt="Live demo" height="28"/></a> <a href="https://github.com/MerjohnPagente/regex-challenge-game"><img src="https://img.shields.io/badge/Source-17325C?style=for-the-badge&logo=github&logoColor=FFB02E" alt="Source" height="28"/></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://merjohnpagente.github.io/MOMENTUM/"><img src="./assets/projects/momentum.jpg" alt="Momentum gym management system" width="100%"></a><br><br>
-<strong>Momentum</strong><br>
-<sub>Gym operations · HTML · JavaScript · localStorage</sub><br>
-<a href="https://merjohnpagente.github.io/MOMENTUM/"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=githubpages&logoColor=17325C" alt="Live demo" height="28"/></a> <a href="https://github.com/MerjohnPagente/MOMENTUM"><img src="https://img.shields.io/badge/Source-17325C?style=for-the-badge&logo=github&logoColor=FFB02E" alt="Source" height="28"/></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://merjohnpagente.github.io/spotify/"><img src="./assets/projects/spotify.jpg" alt="Spotify-inspired streaming UI" width="100%"></a><br><br>
-<strong>Spotify</strong><br>
-<sub>Streaming UI · Flutter · Node.js · MongoDB</sub><br>
-<a href="https://merjohnpagente.github.io/spotify/"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=githubpages&logoColor=17325C" alt="Live demo" height="28"/></a> <a href="https://github.com/MerjohnPagente/spotify"><img src="https://img.shields.io/badge/Source-17325C?style=for-the-badge&logo=github&logoColor=FFB02E" alt="Source" height="28"/></a>
-</td>
+<td width="50%"></td>
 </tr>
 </table>
 
