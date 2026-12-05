@@ -38,29 +38,84 @@ I care about clean interfaces, systems that stay out of the way, and code that a
 
 ## Featured projects
 
-Three builds from my portfolio — each one shipped, linked and open to explore.
+Eleven builds from my portfolio. Tap a project to open it.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://fitcoregyms.vercel.app"><img src="./assets/projects/fitcore.jpg" alt="FitCore Gym Management dashboard" width="100%"></a><br><br>
-<strong>FitCore Gym Management</strong><br>
-<sub>Gym operations · JavaScript · Firebase</sub><br>
-<a href="https://fitcoregyms.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=vercel&logoColor=17325C" alt="Live demo" height="28"/></a> <a href="https://github.com/MerjohnPagente/FITCORE-GYM-MANAGEMENT-SYSTEM"><img src="https://img.shields.io/badge/Source-17325C?style=for-the-badge&logo=github&logoColor=FFB02E" alt="Source" height="28"/></a>
+<a href="https://johntimer.vercel.app/"><img src="./assets/projects/synctimer.jpg" alt="SyncTimer" width="100%"></a><br><br>
+<strong>SyncTimer</strong><br>
+<sub>Web App · React · Vite · Firebase</sub><br>
+<a href="https://johntimer.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=vercel&logoColor=17325C" alt="Live demo" height="28"/></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://classcastmjdev.vercel.app"><img src="./assets/projects/classcast.jpg" alt="ClassCast offline classroom casting" width="100%"></a><br><br>
-<strong>ClassCast</strong><br>
-<sub>Offline classroom · Flutter · WebSocket</sub><br>
-<a href="https://classcastmjdev.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=vercel&logoColor=17325C" alt="Live demo" height="28"/></a> <a href="https://github.com/MerjohnPagente/ClassCast"><img src="https://img.shields.io/badge/Source-17325C?style=for-the-badge&logo=github&logoColor=FFB02E" alt="Source" height="28"/></a>
+<a href="https://fitcoregyms.vercel.app"><img src="./assets/projects/fitcore.jpg" alt="FitCore Gym Management" width="100%"></a><br><br>
+<strong>FitCore Gym Management</strong><br>
+<sub>Web App · HTML5 · CSS3 · JavaScript</sub><br>
+<a href="https://fitcoregyms.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=vercel&logoColor=17325C" alt="Live demo" height="28"/></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://johnfoodland.vercel.app"><img src="./assets/projects/johnfood.jpg" alt="Johnfood Delivery website" width="100%"></a><br><br>
+<a href="https://github.com/merjohnpagente/fitcore-android/releases/latest"><img src="./assets/projects/fitcore-app.jpg" alt="FitCore GMS Mobile App" width="100%"></a><br><br>
+<strong>FitCore GMS Mobile App</strong><br>
+<sub>Mobile App · Flutter · Dart · Firebase</sub><br>
+<a href="https://github.com/merjohnpagente/fitcore-android/releases/latest"><img src="https://img.shields.io/badge/Download_APK-D99A24?style=for-the-badge&logo=android&logoColor=17325C" alt="Download APK" height="28"/></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://classcastmjdev.vercel.app"><img src="./assets/projects/classcast.jpg" alt="ClassCast" width="100%"></a><br><br>
+<strong>ClassCast</strong><br>
+<sub>Website · Flutter · Dart · Shelf</sub><br>
+<a href="https://classcastmjdev.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=vercel&logoColor=17325C" alt="Live demo" height="28"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://johnfoodland.vercel.app"><img src="./assets/projects/johnfood.jpg" alt="Johnfood Delivery" width="100%"></a><br><br>
 <strong>Johnfood Delivery</strong><br>
-<sub>Food ordering · Flutter · Firebase</sub><br>
-<a href="https://johnfoodland.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=vercel&logoColor=17325C" alt="Live demo" height="28"/></a> <a href="https://github.com/MerjohnPagente/JohnFood"><img src="https://img.shields.io/badge/Source-17325C?style=for-the-badge&logo=github&logoColor=FFB02E" alt="Source" height="28"/></a>
+<sub>Website · Flutter · Dart · Firebase</sub><br>
+<a href="https://johnfoodland.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=vercel&logoColor=17325C" alt="Live demo" height="28"/></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://merjohnpagente.github.io/MOMENTUM/"><img src="./assets/projects/momentum.jpg" alt="Momentum" width="100%"></a><br><br>
+<strong>Momentum</strong><br>
+<sub>Web App · HTML5 · CSS3 · JavaScript</sub><br>
+<a href="https://merjohnpagente.github.io/MOMENTUM/"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=githubpages&logoColor=17325C" alt="Live demo" height="28"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://merjohnpagente.github.io/gorillagymapp/"><img src="./assets/projects/gorilla-gym.jpg" alt="Gorilla Gym" width="100%"></a><br><br>
+<strong>Gorilla Gym</strong><br>
+<sub>Web App · Flutter · Dart · Firebase</sub><br>
+<a href="https://merjohnpagente.github.io/gorillagymapp/"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=githubpages&logoColor=17325C" alt="Live demo" height="28"/></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://merjohnpagente.github.io/spotify/"><img src="./assets/projects/spotify.jpg" alt="Spotify" width="100%"></a><br><br>
+<strong>Spotify</strong><br>
+<sub>Web App · Flutter · Dart · Node.js</sub><br>
+<a href="https://merjohnpagente.github.io/spotify/"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=githubpages&logoColor=17325C" alt="Live demo" height="28"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://saristoreinventory.gt.tc/"><img src="./assets/projects/saristore.jpg" alt="SariStore" width="100%"></a><br><br>
+<strong>SariStore</strong><br>
+<sub>Web App · React · Vite · Tailwind CSS</sub><br>
+<a href="https://saristoreinventory.gt.tc/"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge" alt="Live demo" height="28"/></a>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/projects/migcanaway.jpg" alt="Barangay Migcanaway Resident Survey" width="100%"><br><br>
+<strong>Barangay Migcanaway Resident Survey</strong><br>
+<sub>Web App · React · Vite · Tailwind CSS</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://trackmatemjsdev.vercel.app/"><img src="./assets/projects/trackmate.jpg" alt="Trackmate" width="100%"></a><br><br>
+<strong>Trackmate</strong><br>
+<sub>Website · Flutter · Dart · Firebase</sub><br>
+<a href="https://trackmatemjsdev.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-D99A24?style=for-the-badge&logo=vercel&logoColor=17325C" alt="Live demo" height="28"/></a>
 </td>
 <td width="50%"></td>
 </tr>
@@ -69,8 +124,6 @@ Three builds from my portfolio — each one shipped, linked and open to explore.
 <p align="center">
   <a href="https://merjohnpagente.github.io/"><img src="https://img.shields.io/badge/View_all_projects-FFB02E?style=for-the-badge&logo=githubpages&logoColor=17325C" alt="View all projects" height="28"/></a>
 </p>
-
-**Also in the portfolio:** <a href="https://merjohnpagente.github.io/gorillagymapp/"><img src="https://img.shields.io/badge/Gorilla_Gym-View_project-17325C?style=for-the-badge&logo=flutter&logoColor=FFB02E" alt="Gorilla Gym" height="28"/></a> — a Flutter gym management app built around Strength · Focus · Discipline.
 
 <p align="center"><img src="./assets/divider.svg" alt="" width="100%"/></p>
 
